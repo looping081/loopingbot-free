@@ -1,0 +1,17 @@
+{
+  "name": "loopingbot",
+  "version": "1.0.0",
+  "description": "LoopingBot \u2014 bot Discord en fran\u00e7ais pour commandes, factures PDF et gestion de statut (Looping Services \u2014 Facturation Discord).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.13.0",
+    "dotenv": "^16.3.1",
+    "pdfkit": "^0.13.0"
+  }
+}
